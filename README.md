@@ -1,6 +1,6 @@
 
 
-Hi 👋, I'm Anusha Banothu 
+Hi 👋, I'm Anusha Banothu
 
 <h3 align="center">Software Engineer • Full Stack MERN Developer • AI & Machine Learning Enthusiast</h3>
 
