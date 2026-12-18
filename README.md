@@ -100,13 +100,14 @@ Hi 👋, I'm Anusha Banothu
 
 # 🚀 Featured Projects
 
-| Project | Description | Tech |
-|---------|-------------|------|
-| **GrowEasy AI CSV Importer** | AI-powered CRM CSV mapping | React, Node.js, TypeScript |
-| **RideWise** | Bike demand prediction | Python, ML, Streamlit |
-| **ChatSphere** | Real-time chat app | MERN, Socket.IO |
-| **TaskFlow** | Task management app | React, Express |
-| **Ticket Booking System** | Console application | C++ |
+| Project | Description | Technologies |
+|---|---|---|
+| [GrowEasy AI CSV Importer](YOUR_REPOSITORY_LINK) | AI-powered CRM CSV mapping application | React, Node.js, TypeScript |
+| [RideWise](YOUR_REPOSITORY_LINK) | Bike-sharing demand prediction using Machine Learning | Python, XGBoost, Streamlit |
+| [ChatSphere](YOUR_REPOSITORY_LINK) | Real-time messaging application | MERN, Socket.IO |
+| [TaskFlow](YOUR_REPOSITORY_LINK) | Task management application | Flask, HTML, CSS |
+| [AI Knowledge Assistant](YOUR_REPOSITORY_LINK) | Document-based AI assistant using RAG | Python, LangChain, FAISS |
+
 
 ---
 
