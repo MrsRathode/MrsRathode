@@ -153,15 +153,20 @@ Hi 👋, I'm Anusha Banothu
 
 ## 📊 GitHub Analytics
 
-<p align="center">
-  <img src="https://streak-stats.vercel.app?user=MrsRathode&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats" />
-</p>
+### 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MrsRathode&theme=tokyonight" alt="GitHub Profile Summary" />
+  <img src="https://github-readme-stats.vercel.app/api?username=MrsRathode&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrsRathode&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
 </p>
 
----
+### 🔥 GitHub Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=MrsRathode&theme=tokyonight&hide_border=true"/>
+</p>
+
+
 
 # 🎯 2026 Goals
 
