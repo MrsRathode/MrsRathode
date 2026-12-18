@@ -138,11 +138,15 @@ Hi 👋, I'm Anusha Banothu
 
 - 🎖 Ranked among the Top 150 All India candidates in the IISER Aptitude Test (IAT).
 
-# 🌍 Open Source
+# 🌍 Open Source Contributions
 
-- 🎃 Hacktoberfest Participant
-- 🌍 Open Source Contributor
-- 💡 Building, learning, and collaborating with the developer community
+- 🌱 Actively exploring beginner-friendly open-source projects.
+- 💻 Contributing to real-world projects using Python, JavaScript, React, and Node.js.
+- 🔍 Learning collaborative development through Git, GitHub, Issues, and Pull Requests.
+- 🤝 Collaborating with developers and participating in open-source communities.
+- 🚀 Focused on writing clean code, fixing bugs, and building useful features.
+
+
 
 ---
 
